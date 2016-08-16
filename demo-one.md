@@ -1,5 +1,8 @@
 ### The project is ready to run, it exposes a rest service(UserController) using Spring Hateoas, the controller exposes the options to save, find, update and delete users with the UserControllers. It has a classic architecture, (Controller, Facades, Services, Repositories and Entities), it can be used as a template to start a project, it uses gradle to manage the build process and dependencies, I'll explain the technologies used and the idea of each one of them.
 
+**Gradle**
+* Manage the build process and the dependencies of the project
+
 **Liquibase:**
 * Manage the log changes of the database, the file that manage this is db.changelog-master.xml
 
