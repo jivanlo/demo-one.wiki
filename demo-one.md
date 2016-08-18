@@ -35,10 +35,3 @@
 
 **DBUnit**
 * Execute the integration test with configuration of xml files for insert and delete the data needed for the test.
-
-`{`
-	`"name":"Peter",`
-	`"lastName":"Norbil",`
-	`"phone":"679878878",`
-	`"email":"email@server.com"`
-`}`
